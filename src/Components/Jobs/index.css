@@ -1,0 +1,200 @@
+.jobs-page {
+  min-height: 100vh;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.jobs-layout {
+  display: flex;
+  gap: 28px;
+  padding: 30px 7%;
+}
+
+.filters-column {
+  width: 260px;
+  flex-shrink: 0;
+}
+
+.profile-card {
+  padding: 20px;
+  border-radius: 12px;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-size: cover;
+  background-color: #ffffff;
+  color: #475569;
+}
+
+.profile-card img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-card h1 {
+  font-size: 22px;
+  color: #6366f1;
+}
+
+.profile-card p {
+  line-height: 1.5;
+}
+
+.profile-failure {
+  padding: 20px 0;
+}
+
+.filters-column hr {
+  border: 1px solid #475569;
+  margin: 25px 0;
+}
+
+.filters-column > h1,
+.filters-column h1 {
+  font-size: 17px;
+  margin-bottom: 20px;
+}
+
+.filter-list {
+  padding: 0;
+  list-style: none;
+}
+
+.filter-list li {
+  margin: 15px 0;
+  color: #f1f5f9;
+}
+
+.filter-list label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.filter-list input {
+  accent-color: #6366f1;
+}
+
+.jobs-column {
+  flex: 1;
+  min-width: 0;
+}
+
+.search-form {
+  display: flex;
+  width: 100%;
+  max-width: 450px;
+  border: 1px solid #64748b;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.search-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  outline: none;
+}
+
+.search-form button {
+  width: 50px;
+  border: none;
+  background-color: #272727;
+  color: #ffffff;
+  font-size: 18px;
+}
+
+.jobs-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.job-card {
+  background-color: #272727;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 22px;
+}
+
+.job-card-link {
+  color: #ffffff;
+  display: block;
+}
+
+.company-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.company-heading img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+}
+
+.company-heading h1 {
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+
+.company-heading p {
+  margin: 0;
+  color: #fbbf24;
+}
+
+.job-meta {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin: 28px 0 18px;
+  color: #cbd5e1;
+}
+
+.job-meta strong {
+  margin-left: auto;
+  color: #ffffff;
+}
+
+.job-card hr {
+  border: 1px solid #475569;
+}
+
+.job-card h2 {
+  font-size: 18px;
+}
+
+.job-description {
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+@media (max-width: 767px) {
+  .jobs-layout {
+    flex-direction: column;
+    padding: 25px 20px;
+  }
+
+  .filters-column {
+    width: 100%;
+  }
+
+  .jobs-column {
+    width: 100%;
+  }
+
+  .job-card {
+    padding: 18px;
+  }
+
+  .job-meta strong {
+    margin-left: 0;
+  }
+}

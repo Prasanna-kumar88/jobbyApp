@@ -1,0 +1,137 @@
+.job-details-page {
+  min-height: 100vh;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.job-details-main {
+  padding: 35px 7%;
+}
+
+.job-details-card,
+.similar-job-card {
+  padding: 30px;
+  border-radius: 12px;
+  background-color: #272727;
+}
+
+.job-details-card .company-heading img,
+.similar-job-card .company-heading img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+}
+
+.job-details-card .company-heading h1,
+.similar-job-card .company-heading h1 {
+  font-size: 22px;
+}
+
+.star-icon {
+  color: #fbbf24;
+}
+
+.job-details-card hr {
+  border: 1px solid #475569;
+  margin: 25px 0;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.section-heading a {
+  color: #b6c5ff;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.details-description {
+  line-height: 1.8;
+  color: #cbd5e1;
+}
+
+.skills-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(100px, 1fr));
+  gap: 25px;
+  list-style: none;
+  padding: 0;
+  margin: 25px 0;
+}
+
+.skill-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.skill-item img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.life-at-company {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  line-height: 1.8;
+  color: #cbd5e1;
+}
+
+.life-at-company p {
+  flex: 1;
+}
+
+.life-at-company img {
+  width: 35%;
+  border-radius: 8px;
+}
+
+.similar-jobs-heading {
+  font-size: 25px;
+  margin: 35px 0 20px;
+}
+
+.similar-jobs-list {
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.similar-job-card .job-meta {
+  gap: 20px;
+}
+
+@media (max-width: 767px) {
+  .job-details-main {
+    padding: 20px;
+  }
+
+  .job-details-card,
+  .similar-job-card {
+    padding: 20px;
+  }
+
+  .skills-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .life-at-company {
+    flex-direction: column;
+  }
+
+  .life-at-company img {
+    width: 100%;
+  }
+
+  .similar-jobs-list {
+    grid-template-columns: 1fr;
+  }
+}
